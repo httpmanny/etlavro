@@ -1,0 +1,11 @@
+# Ignore CSV 
+*.csv
+
+# Ignore virtual environment
+.venv/
+
+
+__pycache__/
+
+# Ignore uv lock 
+uv.lock
